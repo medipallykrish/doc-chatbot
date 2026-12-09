@@ -1,0 +1,29 @@
+[project]
+name = "enterprise-doc-intelligence-system"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "medipallykrish", email = "medipallykrish@gmail.com" }
+]
+dependencies = [
+    "fastapi[standard]>=0.165.2",
+    "olefile>=0.47",
+    "openpyxl>=3.1.5",
+    "pypdf>=7.3.1",
+    "python-docx>=1.2.0",
+]
+[tool.fastapi]
+entrypoint = "app.main:app"
+
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi[standard]>=0.165.2"
+]
+
+[project.scripts]
+enterprise-doc-intelligence-system = "enterprise_doc_intelligence_system:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
