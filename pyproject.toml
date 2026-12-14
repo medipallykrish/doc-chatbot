@@ -7,9 +7,12 @@ authors = [
     { name = "medipallykrish", email = "medipallykrish@gmail.com" }
 ]
 dependencies = [
+    "dotenv>=0.9.9",
     "fastapi[standard]>=0.165.2",
     "olefile>=0.47",
+    "openai>=3.68.0",
     "openpyxl>=3.1.5",
+    "panel>=1.11.2",
     "pypdf>=7.3.1",
     "python-docx>=1.2.0",
 ]

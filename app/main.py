@@ -8,7 +8,10 @@ import olefile
 from fastapi.responses import FileResponse
 from pypdf import PdfReader
 
+from app.chat_router import router as chat_router
+
 app = FastAPI()
+app.include_router(chat_router)
 
 
 @app.post("/api/documents")
